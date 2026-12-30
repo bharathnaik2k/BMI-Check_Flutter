@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-    <h1 align="center">Self BMI</h1>
+    <h1 align="center">BMI Pro</h1>
     <h4 align="center">Male and Female between 2 years to 120 years can check BMI Here</h4>
 
 <h3 align="center"> Here’s a BMI (Body Mass Index) chart for both males and females. BMI is calculated based on weight (kg) and height (m²) and is the same for males and females, although body composition can differ. The categories for BMI interpretation are the same for both genders.</h3>
@@ -24,30 +24,15 @@
 </h1>
 
 
-<div align="center">
-  <b>Download on</b>
-  &nbsp;
-  <a href="https://play.google.com/store/apps/details?id=com.bnltd.bmi_app">
-    <img
-      src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
-      height="100"
-      alt="Get it on Google Play"
-      style="vertical-align: middle;"
-    />
-  </a>
-</div>
+## 📥 Download on here
+<a href="https://play.google.com/store/apps/details?id=com.bnltd.bmi.pro">
+  <img
+    src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
+    height="100"
+    style="vertical-align: middle;"
+  />
+</a>
 
-<h1 align="center" style="border-bottom: none; vertical-align: middle;">
-  Download on
-  &nbsp;
-  <a href="https://play.google.com/store/apps/details?id=com.bnltd.bmi_app">
-    <img
-      src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
-      height="100"
-      style="vertical-align: middle;"
-    />
-  </a>
-</h1>
 
 ## 📦 App Version
 

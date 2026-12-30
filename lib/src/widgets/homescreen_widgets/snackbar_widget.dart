@@ -10,13 +10,13 @@ class SnackbarWidget {
           margin: const EdgeInsets.all(10),
           padding: const EdgeInsets.all(10),
           decoration: BoxDecoration(
-            color: Colors.grey,
+            color: const Color(0xFF4E4E4E),
             borderRadius: BorderRadius.circular(10),
           ),
           child: Center(
             child: Text(
               message,
-              style: const TextStyle(color: Colors.white),
+              style: const TextStyle(color: Color(0xFFFFFFFF)),
             ),
           ),
         ),

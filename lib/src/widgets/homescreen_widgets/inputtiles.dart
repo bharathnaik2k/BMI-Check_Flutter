@@ -47,6 +47,9 @@ Container inputTile(
                 left: 16,
               ),
               hintText: hintText,
+              hintStyle: const TextStyle(
+                color: Color.fromARGB(255, 158, 158, 158),
+              ),
               border: OutlineInputBorder(
                 borderSide: BorderSide.none,
                 borderRadius: BorderRadius.circular(5),

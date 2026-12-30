@@ -1,4 +1,4 @@
-import 'package:bmi_app/src/widgets/homescreen_widgets/assets_conts.dart';
+import 'package:bmi_pro/src/const/homescreen_const.dart';
 import 'package:flutter/material.dart';
 
 class BmiController extends ChangeNotifier {
@@ -6,14 +6,43 @@ class BmiController extends ChangeNotifier {
   String? bmiNote;
   String? bmiImage;
   Color? bmiColor;
+  bool isCm = true;
 
   final TextEditingController weightcontroller = TextEditingController();
   final TextEditingController heightcontroller = TextEditingController();
 
-  void calculate() {
-    double height =
-        (double.parse(heightcontroller.text.trim()).toInt() / 100) * 2;
-    bmiData = double.parse(weightcontroller.text.trim()).toInt() / height;
+  // void get calculate {
+  //   double height =
+  //       (double.parse(heightcontroller.text.trim()).toInt() / 100) * 2;
+  //   bmiData = double.parse(weightcontroller.text.trim()).toInt() / height;
+  //   resultData();
+  //   notifyListeners();
+  // }
+  void toggleUnit() {
+    isCm = !isCm;
+    notifyListeners();
+  }
+
+  void get calculate {
+    String h = heightcontroller.text.trim();
+    if (h.isEmpty) return;
+    double heightInMeters;
+    if (isCm) {
+      heightInMeters = double.parse(h) / 100;
+    } else {
+      if (h.endsWith('.')) {
+        h = '${h}0';
+      }
+      List<String> parts = h.split('.');
+      double feet = double.parse(parts[0]);
+      double inches = parts.length > 1 ? double.parse(parts[1]) : 0;
+      double heightInCm = (feet * 30.48) + (inches * 2.54);
+      heightInMeters = heightInCm / 100;
+    }
+    bmiData =
+        double.parse(weightcontroller.text.trim()).toInt() /
+        (heightInMeters * heightInMeters);
+
     resultData();
     notifyListeners();
   }

@@ -5,7 +5,7 @@ Text bmiSlogan(String bmislogan) {
     bmislogan,
     style: const TextStyle(
       fontFamily: 'Lobster',
-      fontSize: 18,
+      fontSize: 17,
       fontWeight: FontWeight.bold,
     ),
   );

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-AppBar appBar() {
+AppBar get appBar {
   return AppBar(
     title: const Text('Settings'),
   );

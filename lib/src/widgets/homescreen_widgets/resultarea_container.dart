@@ -37,7 +37,7 @@ Container outputArea(
           Text(
             bmiNote.toString(),
             style: TextStyle(
-              fontSize: 15,
+              fontSize: 18,
               fontWeight: FontWeight.bold,
               color: bmiColor,
             ),
@@ -45,8 +45,8 @@ Container outputArea(
           const SizedBox(height: 10),
           SvgPicture.asset(
             bmiImage,
-            width: 60,
-            height: 60,
+            width: 75,
+            height: 75,
           ),
           const SizedBox(height: 18),
         ],
